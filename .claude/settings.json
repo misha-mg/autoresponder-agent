@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__whatsapp__send.*|mcp__telegram__telegram_send_message",
+        "hooks": [
+          { "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/guard-send.py\"" }
+        ]
+      }
+    ]
+  }
+}

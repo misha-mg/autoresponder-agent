@@ -1,0 +1,7 @@
+config/autoresponder.json
+state/*
+!state/.gitkeep
+.env
+*.session
+node_modules/
+__pycache__/

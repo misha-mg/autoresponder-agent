@@ -1,0 +1,46 @@
+{
+  "owner": {
+    "name": "Owner Name",
+    "language": "en",
+    "timezone": "Europe/Warsaw",
+    "whatsapp_ids": ["48500000000"],
+    "telegram_id": "123456789"
+  },
+  "mode": "drafts",
+  "autopilot_scope": [],
+  "autopilot_mark": "",
+  "channels": {
+    "whatsapp": {
+      "enabled": true,
+      "db": "~/whatsapp-mcp/whatsapp-bridge/store/messages.db",
+      "poll_seconds": 15
+    },
+    "telegram": {
+      "enabled": true,
+      "mcp_dir": "~/telegram-mcp",
+      "poll_seconds": 60
+    }
+  },
+  "chats": [
+    { "channel": "whatsapp", "id": "120363000000000000@g.us", "name": "Client group", "role": "wake" },
+    { "channel": "whatsapp", "id": "48600000000@s.whatsapp.net", "name": "Main client", "role": "wake" },
+    { "channel": "telegram", "id": "987654321", "name": "Partner", "role": "buffer" }
+  ],
+  "batch": {
+    "max_age_minutes": 20,
+    "quiet_hours": { "start": "00:00", "end": "07:00" },
+    "skip_acks": true
+  },
+  "reply_delay_seconds": [10, 40],
+  "max_autopilot_messages_per_hour": 6,
+  "notify": {
+    "macos": true,
+    "ntfy_url": ""
+  },
+  "dispatch": {
+    "engine": "claude",
+    "resume": true,
+    "claude_model": "",
+    "codex_model": ""
+  }
+}
